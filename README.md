@@ -13,9 +13,8 @@
 
 </div>
 
----
 
-## About Me
+## <img src="assets/about.svg" width="100%" alt="About Me"/>
 
 I build backend systems and full-stack products, and take them all the way to production.
 
@@ -25,19 +24,13 @@ I build backend systems and full-stack products, and take them all the way to pr
 - Gurugram, India
 - Open to **internships (Jan – Jun 2027)** and collaborations
 
----
 
-## Flagship Project: [CodingX](https://codingx007.in)
+## <a href="https://codingx007.in"><img src="assets/codingx.svg" width="100%" alt="Flagship Project: CodingX"/></a>
 
 > **An intuition-first DSA learning and contest platform for placement prep.**
 > Designed, built and shipped solo: frontend, backend, DevOps, security and testing.
 
-```mermaid
-flowchart LR
-    A["React 18 SPA<br/>Vercel"] --> B["Express API<br/>Render"]
-    B --> C[("PostgreSQL · Redis")]
-    B --> D["Code Execution Service<br/>Docker sandbox"]
-```
+<img src="assets/architecture.svg" width="100%" alt="CodingX architecture"/>
 
 | Area | Highlights |
 |:---|:---|
@@ -53,9 +46,8 @@ flowchart LR
   <a href="https://codingx007.in"><img src="https://img.shields.io/badge/Visit_codingx007.in-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CodingX"/></a>
 </div>
 
----
 
-## Experience
+## <img src="assets/experience.svg" width="100%" alt="Experience"/>
 
 ### Software Development Intern · Bharat Seva Foundation
 **June 2026 – Present** · Backend & Full Stack
@@ -65,18 +57,16 @@ flowchart LR
 - Integrated **Razorpay** payments, automated ID cards and receipts, and Cloudinary media storage
 - Secured APIs with **JWT, Helmet, CORS and rate limiting**; proposed a Redis + sharding roadmap for **10,00,000+ members**
 
----
 
-## More Projects
+## <img src="assets/projects.svg" width="100%" alt="More Projects"/>
 
 | Project | What it does | Stack |
 |:---|:---|:---|
 | **[ConvertFlow](https://github.com/Rohanpandey914064/Super-websites-change-any-file-type)** | Universal file converter with 7 engines, async job queue and live progress | Next.js · Express · BullMQ · Redis |
 | **ByteBite** | Explores 4,600+ food ingredients as an interactive molecular network | React 18 · Vite · Canvas · Framer Motion |
 
----
 
-## Tech Stack
+## <img src="assets/tech.svg" width="100%" alt="Tech Stack"/>
 
 | | |
 |:---|:---|
@@ -87,9 +77,8 @@ flowchart LR
 | **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) |
 
----
 
-## Certifications
+## <img src="assets/certifications.svg" width="100%" alt="Certifications"/>
 
 | Certification | Issuer | Year |
 |:---|:---|:---:|
@@ -100,9 +89,8 @@ flowchart LR
 | Learning Django Web Development | LinkedIn Learning | 2025 |
 | Red Hat Training Certification | Red Hat | 2025 |
 
----
 
-## Coding Activity
+## <img src="assets/activity.svg" width="100%" alt="Coding Activity"/>
 
 <div align="center">
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="48" viewBox="0 0 840 48" role="img" aria-label="Experience">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#58A6FF" stop-opacity="0"/><stop offset=".5" stop-color="#58A6FF"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient></defs>
+<style>
+text{font:600 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#58A6FF}
+.p{transform-origin:10px 20px;animation:p 2.4s ease-out infinite}
+.s{animation:s 3.6s ease-in-out infinite}
+@keyframes p{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.2);opacity:0}}
+@keyframes s{0%{transform:translateX(-220px)}100%{transform:translateX(840px)}}
+@media (prefers-reduced-motion:reduce){.p,.s{animation:none}}
+</style>
+<circle class="p" cx="10" cy="20" r="5" fill="#58A6FF"/><circle cx="10" cy="20" r="5" fill="#58A6FF"/>
+<text x="30" y="28">Experience</text>
+<rect x="0" y="42" width="840" height="2" rx="1" fill="#58A6FF" opacity=".2"/>
+<rect class="s" x="0" y="41.5" width="220" height="3" rx="1.5" fill="url(#g)"/>
+</svg>

@@ -30,7 +30,7 @@ I build backend systems and full-stack products, and take them all the way to pr
 > **An intuition-first DSA learning and contest platform for placement prep.**
 > Designed, built and shipped solo: frontend, backend, DevOps, security and testing.
 
-<img src="assets/architecture.svg" width="100%" alt="CodingX architecture"/>
+<a href="https://codingx007.in"><img src="assets/codingx-banner.jpg" width="100%" alt="CodingX platform preview"/></a>
 
 | Area | Highlights |
 |:---|:---|
@@ -68,7 +68,7 @@ I build backend systems and full-stack products, and take them all the way to pr
 
 ## <img src="assets/tech.svg" width="100%" alt="Tech Stack"/>
 
-| | |
+| Category | Technologies |
 |:---|:---|
 | **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |

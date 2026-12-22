@@ -10,6 +10,5 @@ text{font:600 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#58A6FF}
 </style>
 <circle class="p" cx="10" cy="20" r="5" fill="#58A6FF"/><circle cx="10" cy="20" r="5" fill="#58A6FF"/>
 <text x="30" y="28">Tech Stack</text>
-<rect x="0" y="42" width="840" height="2" rx="1" fill="#58A6FF" opacity=".2"/>
 <rect class="s" x="0" y="41.5" width="220" height="3" rx="1.5" fill="url(#g)"/>
 </svg>

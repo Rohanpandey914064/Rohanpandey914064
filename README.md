@@ -1,280 +1,123 @@
 <div align="center">
 
-<!-- TYPING ANIMATION -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&lines=Backend+%26+Full+Stack+Developer;Building+Scalable+Distributed+Systems;370%2B+DSA+Problems+on+LeetCode;AWS+Certified+Cloud+Practitioner;SDE+Intern+%40+Bharat+Seva+Foundation;Open+to+Collaboration" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Backend+%26+Full+Stack+Developer;Creator+of+CodingX+%E2%80%94+codingx007.in;350%2B+DSA+Problems+Solved+in+Java;AWS+Certified+Cloud+Practitioner" alt="Backend & Full Stack Developer" />
 
-<br/>
+<p>
+  <a href="https://codingx007.in"><img src="https://img.shields.io/badge/CodingX-Live-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CodingX"/></a>
+  <a href="https://www.linkedin.com/in/rohan-pandey-770768328"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/rohanpandey9140/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:rohanpandey20051119@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
 
-<!-- SOCIAL BADGES -->
-<p>
-  <a href="mailto:rohanpandey20051119@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rohan-pandey-770768328" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/rohanpandey9140/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://github.com/Rohanpandey914064" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-<!-- PROFILE VIEWS & FOLLOWERS -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Rohanpandey914064&label=Profile+Views&color=58a6ff&style=flat-square" alt="Profile Views"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/Rohanpandey914064?label=Followers&style=flat-square&color=58a6ff&logo=github&logoColor=white" alt="Followers"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=Rohanpandey914064&label=Profile+Views&color=58a6ff&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## ![about](https://img.shields.io/badge/-About%20Me-58a6ff?style=flat-square&logoColor=white) &nbsp; About Me
+## About Me
 
-```yaml
-name        : Rohan Pandey
-location    : Gurugram, India
-education   : B.Tech CSE @ KIET Ghaziabad  |  CGPA: 8.41
-role        : Backend & Full Stack Developer  |  SDE Intern @ BSF India
-focus       :
-  - Scalable Backend Systems & REST APIs
-  - Async File-Processing Pipelines (BullMQ + Redis)
-  - Cloud Architecture (AWS Certified)
-currently   :
-  - Building National Olympiad Portal @ Bharat Seva Foundation
-  - 300+ DSA Problems solved on LeetCode in Java
-  - Exploring Microservices & Redis at scale
-motto       : "Craft elegant solutions. Build systems that last."
+I build backend systems and full-stack products, and take them all the way to production.
+
+- **B.Tech CSE**, KIET Ghaziabad · CGPA **8.41** · Class of 2028
+- **SDE Intern** at Bharat Seva Foundation
+- Built **[CodingX](https://codingx007.in)**, a DSA learning and contest platform
+- Gurugram, India
+- Open to **internships (Jan – Jun 2027)** and collaborations
+
+---
+
+## Flagship Project: [CodingX](https://codingx007.in)
+
+> **An intuition-first DSA learning and contest platform for placement prep.**
+> Designed, built and shipped solo: frontend, backend, DevOps, security and testing.
+
+```mermaid
+flowchart LR
+    A["React 18 SPA<br/>Vercel"] --> B["Express API<br/>Render"]
+    B --> C[("PostgreSQL · Redis")]
+    B --> D["Code Execution Service<br/>Docker sandbox"]
 ```
 
-<img align="right" alt="Coding GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340px"/>
+| Area | Highlights |
+|:---|:---|
+| **Backend** | 84 REST endpoints · 32-model Prisma schema · layered N-tier architecture |
+| **Code Runner** | Java, C++, Python, JavaScript in isolated non-root containers with timeouts and a bounded queue |
+| **Contests** | ICPC-style scoring · race-safe submissions · AST-based plagiarism detection |
+| **Security** | JWT · Google OAuth · bcrypt · Helmet · XSS protection · rate limiting |
+| **Quality** | 63 automated tests · k6 load tested at 5k–8k concurrent users · CI/CD auto-deploys |
 
-### Quick Facts
-
-- ▸ &nbsp; **B.Tech CSE** at KIET Ghaziabad *(CGPA: 8.41)*
-- ▸ &nbsp; SDE Intern at **Bharat Seva Foundation (BSF India)** — June 2026 – Present
-- ▸ &nbsp; Solved **350+ DSA problems** on LeetCode using Java
-- ▸ &nbsp; **AWS Certified Cloud Practitioner** *(2026)*
-- ▸ &nbsp; Passionate about **Backend, Full Stack & Cloud**
-- ▸ &nbsp; **rohanpandey20051119@gmail.com**
-- ▸ &nbsp; Based in **Gurugram, India**
-
-<br clear="right"/>
-
----
-
-## ![tech](https://img.shields.io/badge/-Tech%20Stack%20%26%20Tools-58a6ff?style=flat-square&logoColor=white)
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-### Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite"/>
-</p>
-
-### Backend, DevOps & Cloud
-<p>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/BullMQ-FF2D20?style=for-the-badge&logoColor=white" alt="BullMQ"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
-  <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay"/>
-</p>
-
-### Databases & Tools
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
-
----
-
-## ![exp](https://img.shields.io/badge/-Experience-58a6ff?style=flat-square&logoColor=white)
-
-<table width="100%">
-  <tr>
-    <td>
-      <h3>Software Development Intern — Bharat Seva Foundation (BSF India)</h3>
-      <p>
-        <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Express.js-404040?style=flat-square&logo=express&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF"/>
-        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
-        &nbsp;&nbsp;<b>June 2026 – Present</b>
-      </p>
-      <ul>
-        <li>Built backend REST API &amp; MongoDB schemas for a <b>National Olympiad registration &amp; admin portal</b>, compound indexes keeping query latency <b>under 5ms</b>, benchmarked for <b>1,00,000+ members</b></li>
-        <li>Integrated <b>Razorpay payments</b> with signature verification, automated digital ID card/receipt generation, Cloudinary CDN for zero-footprint media storage</li>
-        <li>Secured APIs with <b>JWT auth, Helmet, CORS whitelisting, rate limiting</b>; proposed Redis/sharding roadmap to scale to <b>10,00,000+ members</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## ![projects](https://img.shields.io/badge/-Featured%20Projects-58a6ff?style=flat-square&logoColor=white)
+**Stack:** `React 18` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Redis` `Docker` `Nginx` `k6`
 
 <div align="center">
-
-| Project | Description | Stack | Repo |
-|:---|:---|:---|:---:|
-| **ConvertFlow** | Universal File Converter — SaaS-style platform with 7 conversion engines | Next.js 14 · BullMQ · Redis · Express | [![Repo](https://img.shields.io/badge/-View-181717?style=flat-square&logo=github)](https://github.com/Rohanpandey914064) |
-| **ByteBite** | Molecular Culinary Transformer — 4,600+ ingredients decoded | React 18 · Vite · Canvas · Framer Motion | [![Repo](https://img.shields.io/badge/-View-181717?style=flat-square&logo=github)](https://github.com/Rohanpandey914064) |
-
-</div>
-
-<br/>
-
-<details>
-<summary><b>ConvertFlow – Universal File Converter &nbsp; (click to expand)</b></summary>
-<br/>
-
-> **Next.js 14 · Node.js · Express.js · BullMQ · Redis · Tailwind CSS**
-
-- ▸ Scalable **SaaS-style file conversion platform** with fully decoupled architecture and **7 dedicated conversion engines** across image, PDF, DOCX, and spreadsheet formats
-- ▸ **Asynchronous job processing pipeline** with BullMQ + Redis for background file transformations and real-time progress tracking via SSE
-- ▸ Microservice-inspired design: isolated worker processes per format type, ensuring fault-tolerant and horizontally scalable operations
-
-[![View Repo](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohanpandey914064)
-
-</details>
-
-<details>
-<summary><b>ByteBite – Molecular Culinary Transformer &nbsp; (click to expand)</b></summary>
-<br/>
-
-> **React 18 · Vite · Framer Motion · HTML5 Canvas**
-
-- ▸ Computational gastronomy platform deconstructing **4,600+ food ingredients** into molecular flavor components with compound interaction mapping
-- ▸ Dependency-free **Canvas network graph** with physics-based force simulation for real-time molecular network visualization
-- ▸ Framer Motion-powered transitions — immersive, lab-grade UX with **zero external chart dependencies**
-
-[![View Repo](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohanpandey914064)
-
-</details>
-
----
-
-
-
-
-
-## ![snake](https://img.shields.io/badge/-Contribution%20Snake-58a6ff?style=flat-square&logoColor=white)
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake.svg"/>
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake-dark.svg"/>
-  </picture>
+  <a href="https://codingx007.in"><img src="https://img.shields.io/badge/Visit_codingx007.in-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CodingX"/></a>
 </div>
 
 ---
 
-## ![leetcode](https://img.shields.io/badge/-LeetCode%20Stats-58a6ff?style=flat-square&logoColor=white)
+## Experience
 
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/rohanpandey9140?theme=dark&font=Nunito&ext=heatmap&border=0&radius=20" alt="LeetCode Stats" width="500"/>
-</div>
+### Software Development Intern · Bharat Seva Foundation
+**June 2026 – Present** · Backend & Full Stack
+
+- Built REST APIs and MongoDB schemas for a **National Olympiad registration and admin portal**
+- Designed compound indexes keeping query latency **under 5ms**, benchmarked for **1,00,000+ members**
+- Integrated **Razorpay** payments, automated ID cards and receipts, and Cloudinary media storage
+- Secured APIs with **JWT, Helmet, CORS and rate limiting**; proposed a Redis + sharding roadmap for **10,00,000+ members**
 
 ---
 
-## ![certs](https://img.shields.io/badge/-Certifications-58a6ff?style=flat-square&logoColor=white)
+## More Projects
 
-<div align="center">
+| Project | What it does | Stack |
+|:---|:---|:---|
+| **[ConvertFlow](https://github.com/Rohanpandey914064/Super-websites-change-any-file-type)** | Universal file converter with 7 engines, async job queue and live progress | Next.js · Express · BullMQ · Redis |
+| **ByteBite** | Explores 4,600+ food ingredients as an interactive molecular network | React 18 · Vite · Canvas · Framer Motion |
+
+---
+
+## Tech Stack
+
+| | |
+|:---|:---|
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-FF2D20?style=flat-square) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) |
+
+---
+
+## Certifications
 
 | Certification | Issuer | Year |
 |:---|:---|:---:|
-| **AWS Certified Cloud Practitioner** | Amazon Web Services | 2026 |
-| **Tata GenAI Powered Data Analytics** Job Simulation | Forage | 2025 |
-| **Database Programming with SQL** | Oracle Academy | 2025 |
-| **Introduction to NoSQL Databases** | Coursera / IBM | 2025 |
-| **Learning Django Web Development** | LinkedIn Learning | 2025 |
-| **Red Hat Training Certification** | Red Hat | 2025 |
-
-</div>
+| **[AWS Certified Cloud Practitioner](https://drive.google.com/file/d/10jgsVoqRi0tT71ey9vfUQWJCeiaoM3_v/view)** | Amazon Web Services | 2026 |
+| **[Database Programming with SQL](https://drive.google.com/file/d/1uRKa0cM1kNYU39Ka2MnZu3G-kPpVFzw-/view)** | Oracle Academy | 2025 |
+| **[Introduction to NoSQL Databases](https://drive.google.com/file/d/174GhAO0cPJnicav8pCnIHPai_cJxVXnm/view)** | Coursera / IBM | 2025 |
+| Tata GenAI Powered Data Analytics (Job Simulation) | Forage | 2025 |
+| Learning Django Web Development | LinkedIn Learning | 2025 |
+| Red Hat Training Certification | Red Hat | 2025 |
 
 ---
 
-## ![skills](https://img.shields.io/badge/-Skills%20Snapshot-58a6ff?style=flat-square&logoColor=white)
-
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                       TECHNICAL SKILLS                           ║
-╠═══════════════════════════╦══════════════════════════════════════╣
-║  Languages                ║  C · Java · JS · Python · SQL       ║
-║                           ║  HTML · CSS · Dart                  ║
-╠═══════════════════════════╬══════════════════════════════════════╣
-║  Frameworks / Libraries   ║  Next.js · React.js · Express.js    ║
-║                           ║  FastAPI · Flask · Django · Vite    ║
-║                           ║  Flutter · Tailwind CSS             ║
-╠═══════════════════════════╬══════════════════════════════════════╣
-║  Backend & DevOps         ║  REST API · BullMQ · Redis          ║
-║                           ║  JWT · Docker · AWS · Firebase      ║
-║                           ║  CI/CD · Microservices              ║
-╠═══════════════════════════╬══════════════════════════════════════╣
-║  Databases                ║  MySQL · MongoDB · NoSQL            ║
-╠═══════════════════════════╬══════════════════════════════════════╣
-║  CS Fundamentals          ║  DSA · OOP · DBMS · OS              ║
-╚═══════════════════════════╩══════════════════════════════════════╝
-```
-
----
-
-## ![connect](https://img.shields.io/badge/-Let's%20Connect-58a6ff?style=flat-square&logoColor=white)
+## Coding Activity
 
 <div align="center">
 
-<a href="mailto:rohanpandey20051119@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/rohan-pandey-770768328">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://leetcode.com/u/rohanpandey9140/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
+<img src="https://leetcard.jacoblin.cool/rohanpandey9140?theme=dark&font=Nunito&ext=heatmap&border=0&radius=20" alt="LeetCode stats" width="500"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake.svg"/>
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Rohanpandey914064/Rohanpandey914064/output/github-snake-dark.svg"/>
+</picture>
 
 <br/><br/>
 
-<i>Open to <b>collaborations, freelance work, and full-time opportunities.</b></i>
+**Have an idea or an opportunity? [Let's connect](mailto:rohanpandey20051119@gmail.com).**
 
-<br/>
-
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4776E6&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4776E6&height=110&section=footer" alt=""/>
 
 </div>
